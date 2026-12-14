@@ -1,6 +1,7 @@
 # alz-geo-pipeline
 
 [![tests](https://github.com/heramn/alz-geo-pipeline/actions/workflows/tests.yml/badge.svg)](https://github.com/heramn/alz-geo-pipeline/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25173410.svg)](https://doi.org/10.5281/zenodo.25173410)
 
 Analysis code and results for:
 

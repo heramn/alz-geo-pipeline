@@ -4,6 +4,7 @@ type: software
 title: "alz-geo-pipeline: code for 'Probes Discarded by Detection Filtering Retain Cross-Cohort Classification Signal for Alzheimer's Disease in Two AddNeuroMed Blood Microarray Cohorts'"
 version: 1.0.0
 date-released: "2026-12-14"
+doi: "10.5281/zenodo.25173410"
 license: MIT
 repository-code: "https://github.com/heramn/alz-geo-pipeline"
 authors:
