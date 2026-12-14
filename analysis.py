@@ -16,6 +16,7 @@ import os
 import sys
 import time
 import warnings
+import zlib
 from io import StringIO
 
 import numpy as np
@@ -620,7 +621,7 @@ def stage_T1(D):
         done = out.get(key, {}).get("null", [])
         P(f"  {key}   observed {obs:.4f}   n_probes {n_pr}   resuming at {len(done)}")
         # seed from crc32 so it is the same in every process
-        rs = np.random.RandomState(20260808 + abs(hash(key)) % 10000)
+        rs = np.random.RandomState(20260808 + zlib.crc32(key.encode()) % 10000)
         # skip draws already used when resuming
         for _ in range(len(done)):
             rs.permutation(len(ya))
