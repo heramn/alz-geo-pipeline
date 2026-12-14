@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "alz-geo-pipeline: code for 'Probes Discarded by Detection Filtering Retain Cross-Cohort Classification Signal for Alzheimer's Disease in Two AddNeuroMed Blood Microarray Cohorts'"
+version: 1.0.1
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/heramn/alz-geo-pipeline"
+authors:
+  - family-names: "Nagabhairu"
+    given-names: "Heram"
+keywords:
+  - Alzheimer's disease
+  - blood transcriptomics
+  - microarray
+  - detection filtering
+  - Illumina BeadChip
+  - AddNeuroMed
+  - GSE63060
+  - GSE63061
